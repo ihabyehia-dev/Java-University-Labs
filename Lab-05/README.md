@@ -1,5 +1,7 @@
 # Java Lab 5 - Linked List Practice
 
+[All Java labs](../README.md)
+
 A student linked-list implementation with custom nodes. This lab explores insertion, deletion and simple computations over integer values.
 
 ## Exercises included
