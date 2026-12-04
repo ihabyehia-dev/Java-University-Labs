@@ -1,5 +1,7 @@
 # Java Lab 6 - Recursion and Search
 
+[All Java labs](../README.md)
+
 Recursion exercises in Java, using a class called `UML` and a small console demonstration.
 
 ## Exercises
