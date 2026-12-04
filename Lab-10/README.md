@@ -1,5 +1,7 @@
 # Java Lab 10 - Linked List Queue
 
+[All Java labs](../README.md)
+
 A Java Data Structures lab implementing a queue using a custom linked list rather than the built-in Java Queue interface.
 
 ## Concepts
