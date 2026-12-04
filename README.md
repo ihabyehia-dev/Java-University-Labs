@@ -9,9 +9,9 @@ A collection of Java programming and data structures coursework from Beirut Arab
 | [Lab 01](Lab-01/) | Array exercises |
 | [Lab 02](Lab-02/) | Arrays and Java modules |
 | [Lab 03](Lab-03/) | Linked lists |
-| [Lab 04](Lab-04/) | Linked list operations |
+| [Lab 04](Lab-04/) | Doubly linked list operations |
 | [Lab 05](Lab-05/) | Linked lists |
-| [Lab 06](Lab-06/) | Class design |
+| [Lab 06](Lab-06/) | Recursion and search |
 | [Lab 07](Lab-07/) | Doubly linked lists |
 | [Lab 09](Lab-09/) | Character stack |
 | [Lab 10](Lab-10/) | Queues |
