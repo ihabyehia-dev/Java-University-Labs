@@ -1,5 +1,7 @@
 # Java Lab 4 - Doubly Linked List Exercises
 
+[All Java labs](../README.md)
+
 Practice working with a linked list that tracks a `head` and `tail`, and nodes with `next` and `prev` links.
 
 ## Concepts
