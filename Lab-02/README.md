@@ -1,5 +1,7 @@
 # Java Lab 2 - Integer Array Operations
 
+[All Java labs](../README.md)
+
 This is another version of the integer-array data structures exercise, with `ArrayyInt.java`, `Main.java`, and an Eclipse module descriptor.
 
 ## What it practices
