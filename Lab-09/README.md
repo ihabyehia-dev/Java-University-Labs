@@ -1,5 +1,7 @@
 # Java Lab 9 - Stack and Balanced Brackets
 
+[All Java labs](../README.md)
+
 This Java exercise implements a simple **character stack using an array**. It checks whether parentheses, square brackets and curly braces match.
 
 ## Features
