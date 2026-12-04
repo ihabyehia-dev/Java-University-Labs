@@ -1,5 +1,7 @@
 # Java Lab 3 - Singly Linked List
 
+[All Java labs](../README.md)
+
 An early implementation of a singly linked list using custom `Node` objects and a reference to the first node (`head`).
 
 ## Concepts
