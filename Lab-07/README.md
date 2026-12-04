@@ -1,5 +1,7 @@
 # Java Lab 7 - Doubly Linked List
 
+[All Java labs](../README.md)
+
 A hands-on Java exercise about nodes with two links: `next` and `prev`.
 
 ## Skills practiced
