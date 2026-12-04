@@ -1,5 +1,7 @@
 # Java Lab 1 - Integer Arrays
 
+[All Java labs](../README.md)
+
 Data Structures practice in Java using a fixed-size array. The main exercise is `ArrayyInt.java`, with an interactive test in `Main.java`.
 
 ## Topics
