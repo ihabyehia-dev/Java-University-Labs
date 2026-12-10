@@ -4,18 +4,18 @@ Java programming and data structures coursework from Beirut Arab University. Eac
 
 ## Lab index
 
-| Lab | Topic | Original repository |
-| --- | --- | --- |
-| [Lab 01](Lab-01/) | Array exercises | [Original](https://github.com/ihabyehia-dev/lab1.java) |
-| [Lab 02](Lab-02/) | Arrays and Java modules | [Original](https://github.com/ihabyehia-dev/lab2.java) |
-| [Lab 03](Lab-03/) | Linked lists | [Original](https://github.com/ihabyehia-dev/lab3.java) |
-| [Lab 04](Lab-04/) | Doubly linked list operations | [Original](https://github.com/ihabyehia-dev/lab4.java) |
-| [Lab 05](Lab-05/) | Linked lists | [Original](https://github.com/ihabyehia-dev/lab5.java) |
-| [Lab 06](Lab-06/) | Recursion and search | [Original](https://github.com/ihabyehia-dev/lab6.java) |
-| [Lab 07](Lab-07/) | Doubly linked lists | [Original](https://github.com/ihabyehia-dev/lab7.java) |
-| [Lab 09](Lab-09/) | Character stack | [Original](https://github.com/ihabyehia-dev/lab9.java) |
-| [Lab 10](Lab-10/) | Queues | [Original](https://github.com/ihabyehia-dev/lab10.java) |
-| [Lab 11](Lab-11/) | Priority queues | [Original](https://github.com/ihabyehia-dev/lab11.java) |
+| Lab | Topic |
+| --- | --- |
+| [Lab 01](Lab-01/) | Array exercises |
+| [Lab 02](Lab-02/) | Arrays and Java modules |
+| [Lab 03](Lab-03/) | Linked lists |
+| [Lab 04](Lab-04/) | Doubly linked list operations |
+| [Lab 05](Lab-05/) | Linked lists |
+| [Lab 06](Lab-06/) | Recursion and search |
+| [Lab 07](Lab-07/) | Doubly linked lists |
+| [Lab 09](Lab-09/) | Character stack |
+| [Lab 10](Lab-10/) | Queues |
+| [Lab 11](Lab-11/) | Priority queues |
 
 Lab 08 is intentionally absent: no original Lab 08 repository was available.
 
@@ -25,7 +25,7 @@ Install a Java Development Kit (JDK). Follow the README inside each lab and comp
 
 ## About this collection
 
-These are university learning exercises, not production applications. The collection contains consolidated file snapshots. The original repositories remain available for their individual commit histories. Original non-README files were checked against their source repositories by Git blob hash; the consolidation does not imply that every exercise has been rebuilt or tested.
+These are university learning exercises, not production applications. The collection contains consolidated file snapshots. The original repositories have been retired; their Git histories have been backed up locally. Original non-README files were checked against their source repositories by Git blob hash; the consolidation does not imply that every exercise has been rebuilt or tested.
 
 ## Other university coursework
 
